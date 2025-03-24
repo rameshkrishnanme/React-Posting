@@ -3,8 +3,9 @@ import ReactDOM from "react-dom/client";
 import Posts, { loader as PostLoaders } from "./routes/Posts";
 import { RouterProvider, createBrowserRouter } from "react-router-dom";
 import "./index.css";
-import NewPost, {action as newPostAction} from "./routes/NewPost";
+import NewPost, { action as newPostAction } from "./routes/NewPost";
 import RootLayout from "./routes/RootLayout";
+import PostDetails, {loader as postDetailsLoader} from "./components/PostDetails";
 
 const router = createBrowserRouter([
   {
@@ -21,6 +22,11 @@ const router = createBrowserRouter([
             element: <NewPost />,
             action: newPostAction,
           },
+          {
+            path: "/view-post/:id",
+            element: <PostDetails />,
+            loader: postDetailsLoader
+          }
         ],
       },
     ],

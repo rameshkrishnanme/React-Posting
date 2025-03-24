@@ -54,7 +54,7 @@ function PostsList({ isPosting, stopPosting }) {
       {posts.length > 0 && (
         <ul className={styles.posts}>
           {posts.map((post, index) => {
-            return <Post key={index} author={post.author} body={post.body} />;
+            return <Post id={post.id} key={index} author={post.author} body={post.body} />;
           })}
         </ul>
       )}

@@ -1,12 +1,14 @@
-
-import styles from './Post.module.css'
+import { Link } from "react-router-dom";
+import styles from "./Post.module.css";
 
 //function Post({author, body}) {
 function Post(props) {
   return (
     <li className={styles.post}>
-      <p className={styles.author}>{props.author}</p>
-      <p className={styles.text}>{props.body}</p>
+      <Link to={`/view-post/${props.id}`}>
+        <p className={styles.author}>{props.author}</p>
+        <p className={styles.text}>{props.body}</p>
+      </Link>
     </li>
   );
 }
