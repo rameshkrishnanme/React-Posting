@@ -21,7 +21,7 @@ If you are developing a production application, we recommend using TypeScript wi
 
 ## Backend
 inside backend folder
-  npm start
+  - npm start
 
 ## Frondend
-  npm run dev
+  - npm run dev
